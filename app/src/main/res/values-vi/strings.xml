@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_menu">Menu</string>
+    <string name="btn_cancel">Hủy</string>
+    <string name="btn_confirm">Xác nhận</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="btn_edit">Sửa</string>
+    <string name="btn_download">Tải</string>
+
+    <string name="screen_text_translate_title">Dịch văn bản</string>
+    <string name="screen_voice_translate_title">Dịch giọng nói</string>
+    <string name="screen_about_title">Giới thiệu</string>
+    <string name="screen_choose_language_title">Chọn ngôn ngữ</string>
+    <string name="screen_offline_models_title">Dịch ngoại tuyến</string>
+    <string name="screen_history_title">Lịch sử</string>
+    <string name="screen_feedback_title">Phản hồi</string>
+    <string name="screen_email_binding_title">Email</string>
+
+    <string name="home_input_placeholder">Nhập văn bản để dịch</string>
+
+    <string name="picker_title_source">Chọn ngôn ngữ nguồn</string>
+    <string name="picker_title_target">Chọn ngôn ngữ đích</string>
+    <string name="picker_search_placeholder">Tìm ngôn ngữ</string>
+
+    <string name="dialog_download_model_title">Tải mô hình ngoại tuyến</string>
+    <string name="dialog_download_model_message">Chế độ ngoại tuyến đang bật. Mô hình cho \"%1$s\" chưa được tải về. Sau khi tải, bạn có thể dịch ngoại tuyến (mặc định chỉ qua Wi-Fi).</string>
+
+    <string name="badge_offline">Ngoại tuyến</string>
+    <string name="badge_online">Trực tuyến</string>
+    <string name="badge_downloaded">Đã tải</string>
+    <string name="badge_downloading">Đang tải</string>
+    <string name="badge_not_downloaded">Chưa tải</string>
+
+    <string name="err_translate_failed">Dịch thất bại</string>
+    <string name="err_translate_online_request">Dịch thất bại</string>
+    <string name="err_translate_service">Dịch vụ dịch không khả dụng</string>
+    <string name="err_translate_network_unavailable">Không có kết nối mạng. Hãy kiểm tra mạng hoặc bật dịch ngoại tuyến.</string>
+    <string name="err_translate_offline">Dịch ngoại tuyến thất bại</string>
+    <string name="err_translate_with_detail">%1$s: %2$s</string>
+
+    <string name="voice_listening_with_lang">Đang nghe… vui lòng nói (ngôn ngữ: %1$s)</string>
+    <string name="voice_tap_to_start">Nhấn nút bên dưới để nói</string>
+    <string name="voice_translating">Nhận diện xong, đang dịch…</string>
+    <string name="voice_no_content">Không phát hiện giọng nói</string>
+    <string name="voice_no_service">Thiết bị này không có dịch vụ nhận diện giọng nói</string>
+
+    <string name="err_speech_audio">Lỗi ghi âm</string>
+    <string name="err_speech_client">Lỗi máy khách</string>
+    <string name="err_speech_permissions">Thiếu quyền ghi âm</string>
+    <string name="err_speech_network">Lỗi mạng</string>
+    <string name="err_speech_network_timeout">Quá thời gian mạng</string>
+    <string name="err_speech_no_match">Không nhận diện được, vui lòng thử lại</string>
+    <string name="err_speech_busy">Dịch vụ đang bận, vui lòng thử lại sau</string>
+    <string name="err_speech_server">Lỗi máy chủ</string>
+    <string name="err_speech_timeout">Quá thời gian chờ giọng nói</string>
+    <string name="err_speech_general">Nhận diện giọng nói thất bại (code=%1$d)</string>
+
+    <string name="err_tts_engine_not_available">Không có công cụ TTS khả dụng trên thiết bị này</string>
+    <string name="err_tts_playback_failed">Phát giọng nói thất bại</string>
+    <string name="err_tts_playback_failed_code">Phát giọng nói thất bại (mã lỗi %1$d)</string>
+    <string name="err_tts_data_missing">Chưa cài dữ liệu TTS cho \"%1$s\". Vui lòng cài gói giọng nói trong cài đặt hệ thống.</string>
+    <string name="err_tts_language_not_supported">Công cụ TTS hiện tại không hỗ trợ \"%1$s\"</string>
+    <string name="err_tts_speak_call_failed">Gọi phát TTS thất bại</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">Email:</string>
+    <string name="about_privacy_policy">Chính sách bảo mật</string>
+    <string name="about_terms_service">Điều khoản dịch vụ</string>
+
+    <string name="choose_lang_subtitle">Chọn ngôn ngữ ứng dụng</string>
+
+    <string name="email_binding_headline">Thêm nhiều bản dịch trực tuyến mỗi ngày</string>
+    <string name="email_binding_body">Thêm email bạn có thể nhận thư. Điều này giúp dịch trực tuyến dùng được lâu hơn mỗi ngày.</string>
+    <string name="email_binding_placeholder">Địa chỉ email</string>
+    <string name="email_binding_save">Lưu Email</string>
+    <string name="email_binding_saved">Đã lưu email</string>
+    <string name="email_binding_invalid">Nhập địa chỉ email hợp lệ</string>
+
+    <string name="offline_toggle_title">Dịch ngoại tuyến</string>
+    <string name="offline_toggle_subtitle">Chế độ ngoại tuyến</string>
+    <string name="offline_section_recently_used">Đã dùng gần đây</string>
+    <string name="offline_section_all_languages">Tất cả ngôn ngữ</string>
+
+    <string name="history_dialog_tips_title">Lưu ý</string>
+    <string name="history_dialog_delete_message">Bạn có chắc muốn xóa dữ liệu này không?</string>
+
+    <string name="feedback_description">Có ý tưởng hay phát hiện lỗi? Hãy gửi email cho chúng tôi, chúng tôi sẽ phản hồi sớm.</string>
+    <string name="feedback_send_email">Gửi Email</string>
+    <string name="feedback_good">Tốt</string>
+    <string name="feedback_bad">Tệ</string>
+
+    <string name="drawer_welcome_to">Chào mừng đến</string>
+    <string name="drawer_section_settings">Cài đặt</string>
+    <string name="drawer_quick_favorite">Yêu thích</string>
+    <string name="drawer_quick_history">Lịch sử</string>
+    <string name="drawer_setting_offline">Dịch ngoại tuyến</string>
+    <string name="drawer_setting_language">Ngôn ngữ</string>
+    <string name="drawer_setting_email">Email</string>
+    <string name="drawer_setting_feedback">Phản hồi</string>
+    <string name="drawer_setting_about">Giới thiệu</string>
+
+    <string name="empty_state_default">Không có dữ liệu</string>
+
+    <string name="cd_play_source">Phát bản gốc</string>
+    <string name="cd_copy_source">Sao chép bản gốc</string>
+    <string name="cd_clear">Xóa</string>
+    <string name="cd_play">Phát</string>
+    <string name="cd_copy">Sao chép</string>
+    <string name="cd_favorite">Yêu thích</string>
+    <string name="cd_share">Chia sẻ</string>
+
+    <string name="cd_voice_fab">Dịch giọng nói</string>
+    <string name="cd_listening">Đang nghe</string>
+    <string name="cd_tap_to_speak">Nhấn để nói</string>
+    <string name="voice_button_label">Giọng nói</string>
+</resources>

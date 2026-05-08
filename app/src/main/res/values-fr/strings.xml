@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">Retour</string>
+    <string name="cd_menu">Menu</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_edit">Modifier</string>
+    <string name="btn_download">Télécharger</string>
+
+    <string name="screen_text_translate_title">Traduire un texte</string>
+    <string name="screen_voice_translate_title">Traduire la voix</string>
+    <string name="screen_about_title">À propos</string>
+    <string name="screen_choose_language_title">Choisir la langue</string>
+    <string name="screen_offline_models_title">Traduction hors ligne</string>
+    <string name="screen_history_title">Historique</string>
+    <string name="screen_feedback_title">Commentaires</string>
+    <string name="screen_email_binding_title">E-mail</string>
+
+    <string name="home_input_placeholder">Saisir le texte à traduire</string>
+
+    <string name="picker_title_source">Choisir la langue source</string>
+    <string name="picker_title_target">Choisir la langue cible</string>
+    <string name="picker_search_placeholder">Rechercher une langue</string>
+
+    <string name="dialog_download_model_title">Télécharger le modèle hors ligne</string>
+    <string name="dialog_download_model_message">Mode hors ligne activé. Le modèle pour \"%1$s\" n\'est pas encore téléchargé. Après le téléchargement, vous pourrez traduire hors ligne (Wi-Fi uniquement par défaut).</string>
+
+    <string name="badge_offline">Hors ligne</string>
+    <string name="badge_online">En ligne</string>
+    <string name="badge_downloaded">Téléchargé</string>
+    <string name="badge_downloading">Téléchargement</string>
+    <string name="badge_not_downloaded">Non téléchargé</string>
+
+    <string name="err_translate_failed">Échec de la traduction</string>
+    <string name="err_translate_online_request">Échec de la traduction</string>
+    <string name="err_translate_service">Le service de traduction est indisponible</string>
+    <string name="err_translate_network_unavailable">Aucune connexion réseau. Vérifiez votre réseau ou activez la traduction hors ligne.</string>
+    <string name="err_translate_offline">Échec de la traduction hors ligne</string>
+    <string name="err_translate_with_detail">%1$s : %2$s</string>
+
+    <string name="voice_listening_with_lang">J\'écoute… veuillez parler (langue : %1$s)</string>
+    <string name="voice_tap_to_start">Appuyez sur le bouton ci-dessous pour parler</string>
+    <string name="voice_translating">Reconnaissance terminée, traduction…</string>
+    <string name="voice_no_content">Aucune voix détectée</string>
+    <string name="voice_no_service">Aucun service de reconnaissance vocale disponible sur cet appareil</string>
+
+    <string name="err_speech_audio">Erreur d\'enregistrement audio</string>
+    <string name="err_speech_client">Erreur client</string>
+    <string name="err_speech_permissions">Autorisation du microphone manquante</string>
+    <string name="err_speech_network">Erreur réseau</string>
+    <string name="err_speech_network_timeout">Délai du réseau dépassé</string>
+    <string name="err_speech_no_match">Aucune reconnaissance, veuillez réessayer</string>
+    <string name="err_speech_busy">Service de reconnaissance occupé, réessayer plus tard</string>
+    <string name="err_speech_server">Erreur serveur</string>
+    <string name="err_speech_timeout">Délai d\'attente de la parole dépassé</string>
+    <string name="err_speech_general">Échec de la reconnaissance vocale (code=%1$d)</string>
+
+    <string name="err_tts_engine_not_available">Aucun moteur TTS disponible sur cet appareil</string>
+    <string name="err_tts_playback_failed">Échec de la lecture vocale</string>
+    <string name="err_tts_playback_failed_code">Échec de la lecture vocale (code %1$d)</string>
+    <string name="err_tts_data_missing">Les données TTS pour \"%1$s\" ne sont pas installées. Veuillez installer le pack vocal dans les paramètres système.</string>
+    <string name="err_tts_language_not_supported">Le moteur TTS actuel ne prend pas en charge \"%1$s\"</string>
+    <string name="err_tts_speak_call_failed">Échec de l\'appel TTS</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">E-mail :</string>
+    <string name="about_privacy_policy">Politique de confidentialité</string>
+    <string name="about_terms_service">Conditions d\'utilisation</string>
+
+    <string name="choose_lang_subtitle">Choisir la langue de l\'application</string>
+
+    <string name="email_binding_headline">Plus de traductions en ligne chaque jour</string>
+    <string name="email_binding_body">Ajoutez une adresse e-mail que vous pouvez recevoir. Cela aide à garder la traduction en ligne disponible plus longtemps chaque jour.</string>
+    <string name="email_binding_placeholder">Adresse e-mail</string>
+    <string name="email_binding_save">Enregistrer l\'e-mail</string>
+    <string name="email_binding_saved">E-mail enregistré</string>
+    <string name="email_binding_invalid">Saisissez une adresse e-mail valide</string>
+
+    <string name="offline_toggle_title">Traduction hors ligne</string>
+    <string name="offline_toggle_subtitle">Mode hors ligne</string>
+    <string name="offline_section_recently_used">Récemment utilisées</string>
+    <string name="offline_section_all_languages">Toutes les langues</string>
+
+    <string name="history_dialog_tips_title">Astuce</string>
+    <string name="history_dialog_delete_message">Voulez-vous vraiment supprimer ces données ?</string>
+
+    <string name="feedback_description">Une idée ou un bug ? Envoyez-nous un e-mail, nous répondrons rapidement.</string>
+    <string name="feedback_send_email">Envoyer un e-mail</string>
+    <string name="feedback_good">Bien</string>
+    <string name="feedback_bad">Mauvais</string>
+
+    <string name="drawer_welcome_to">Bienvenue sur</string>
+    <string name="drawer_section_settings">Paramètres</string>
+    <string name="drawer_quick_favorite">Favoris</string>
+    <string name="drawer_quick_history">Historique</string>
+    <string name="drawer_setting_offline">Traduction hors ligne</string>
+    <string name="drawer_setting_language">Langue</string>
+    <string name="drawer_setting_email">E-mail</string>
+    <string name="drawer_setting_feedback">Commentaires</string>
+    <string name="drawer_setting_about">À propos</string>
+
+    <string name="empty_state_default">Aucune donnée</string>
+
+    <string name="cd_play_source">Lire l\'original</string>
+    <string name="cd_copy_source">Copier l\'original</string>
+    <string name="cd_clear">Effacer</string>
+    <string name="cd_play">Lire</string>
+    <string name="cd_copy">Copier</string>
+    <string name="cd_favorite">Favori</string>
+    <string name="cd_share">Partager</string>
+
+    <string name="cd_voice_fab">Traduction vocale</string>
+    <string name="cd_listening">J\'écoute</string>
+    <string name="cd_tap_to_speak">Appuyer pour parler</string>
+    <string name="voice_button_label">Voix</string>
+</resources>

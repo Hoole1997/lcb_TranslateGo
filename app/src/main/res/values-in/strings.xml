@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_menu">Menu</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_confirm">Konfirmasi</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_download">Unduh</string>
+
+    <string name="screen_text_translate_title">Terjemah Teks</string>
+    <string name="screen_voice_translate_title">Terjemah Suara</string>
+    <string name="screen_about_title">Tentang</string>
+    <string name="screen_choose_language_title">Pilih Bahasa</string>
+    <string name="screen_offline_models_title">Terjemahan offline</string>
+    <string name="screen_history_title">Riwayat</string>
+    <string name="screen_feedback_title">Masukan</string>
+    <string name="screen_email_binding_title">Email</string>
+
+    <string name="home_input_placeholder">Ketik teks untuk diterjemahkan</string>
+
+    <string name="picker_title_source">Pilih bahasa sumber</string>
+    <string name="picker_title_target">Pilih bahasa tujuan</string>
+    <string name="picker_search_placeholder">Cari bahasa</string>
+
+    <string name="dialog_download_model_title">Unduh model offline</string>
+    <string name="dialog_download_model_message">Mode offline aktif. Model untuk \"%1$s\" belum diunduh. Setelah selesai, Anda bisa menerjemahkan offline (default hanya melalui Wi-Fi).</string>
+
+    <string name="badge_offline">Offline</string>
+    <string name="badge_online">Online</string>
+    <string name="badge_downloaded">Terunduh</string>
+    <string name="badge_downloading">Mengunduh</string>
+    <string name="badge_not_downloaded">Belum diunduh</string>
+
+    <string name="err_translate_failed">Terjemahan gagal</string>
+    <string name="err_translate_online_request">Terjemahan gagal</string>
+    <string name="err_translate_service">Layanan terjemahan tidak tersedia</string>
+    <string name="err_translate_network_unavailable">Tidak ada koneksi jaringan. Periksa jaringan Anda atau aktifkan terjemahan offline.</string>
+    <string name="err_translate_offline">Terjemahan offline gagal</string>
+    <string name="err_translate_with_detail">%1$s: %2$s</string>
+
+    <string name="voice_listening_with_lang">Mendengarkan… silakan bicara (bahasa: %1$s)</string>
+    <string name="voice_tap_to_start">Tekan tombol di bawah untuk berbicara</string>
+    <string name="voice_translating">Pengenalan selesai, menerjemahkan…</string>
+    <string name="voice_no_content">Tidak ada suara terdeteksi</string>
+    <string name="voice_no_service">Layanan pengenalan suara tidak tersedia di perangkat ini</string>
+
+    <string name="err_speech_audio">Kesalahan perekaman audio</string>
+    <string name="err_speech_client">Kesalahan klien</string>
+    <string name="err_speech_permissions">Izin mikrofon tidak diberikan</string>
+    <string name="err_speech_network">Kesalahan jaringan</string>
+    <string name="err_speech_network_timeout">Waktu jaringan habis</string>
+    <string name="err_speech_no_match">Tidak dikenali, silakan coba lagi</string>
+    <string name="err_speech_busy">Layanan pengenalan sibuk, coba lagi nanti</string>
+    <string name="err_speech_server">Kesalahan server</string>
+    <string name="err_speech_timeout">Waktu menunggu suara habis</string>
+    <string name="err_speech_general">Pengenalan suara gagal (code=%1$d)</string>
+
+    <string name="err_tts_engine_not_available">Tidak ada mesin TTS tersedia di perangkat ini</string>
+    <string name="err_tts_playback_failed">Pemutaran suara gagal</string>
+    <string name="err_tts_playback_failed_code">Pemutaran suara gagal (kode kesalahan %1$d)</string>
+    <string name="err_tts_data_missing">Data TTS untuk \"%1$s\" belum terpasang. Silakan pasang paket suara di pengaturan sistem.</string>
+    <string name="err_tts_language_not_supported">Mesin TTS saat ini tidak mendukung \"%1$s\"</string>
+    <string name="err_tts_speak_call_failed">Pemanggilan TTS gagal</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">Email:</string>
+    <string name="about_privacy_policy">Kebijakan Privasi</string>
+    <string name="about_terms_service">Syarat Layanan</string>
+
+    <string name="choose_lang_subtitle">Pilih bahasa aplikasi</string>
+
+    <string name="email_binding_headline">Lebih banyak terjemahan online setiap hari</string>
+    <string name="email_binding_body">Tambahkan email yang bisa Anda terima. Ini membantu terjemahan online tetap tersedia lebih lama setiap hari.</string>
+    <string name="email_binding_placeholder">Alamat email</string>
+    <string name="email_binding_save">Simpan Email</string>
+    <string name="email_binding_saved">Email tersimpan</string>
+    <string name="email_binding_invalid">Masukkan alamat email yang valid</string>
+
+    <string name="offline_toggle_title">Terjemahan Offline</string>
+    <string name="offline_toggle_subtitle">Mode offline</string>
+    <string name="offline_section_recently_used">Baru Digunakan</string>
+    <string name="offline_section_all_languages">Semua Bahasa</string>
+
+    <string name="history_dialog_tips_title">Tips</string>
+    <string name="history_dialog_delete_message">Yakin ingin menghapus data ini?</string>
+
+    <string name="feedback_description">Punya ide atau menemukan bug? Kirim email kepada kami dan kami akan segera membalas.</string>
+    <string name="feedback_send_email">Kirim Email</string>
+    <string name="feedback_good">Bagus</string>
+    <string name="feedback_bad">Buruk</string>
+
+    <string name="drawer_welcome_to">Selamat datang di</string>
+    <string name="drawer_section_settings">Pengaturan</string>
+    <string name="drawer_quick_favorite">Favorit</string>
+    <string name="drawer_quick_history">Riwayat</string>
+    <string name="drawer_setting_offline">Terjemahan Offline</string>
+    <string name="drawer_setting_language">Bahasa</string>
+    <string name="drawer_setting_email">Email</string>
+    <string name="drawer_setting_feedback">Masukan</string>
+    <string name="drawer_setting_about">Tentang</string>
+
+    <string name="empty_state_default">Tidak ada data</string>
+
+    <string name="cd_play_source">Putar sumber</string>
+    <string name="cd_copy_source">Salin sumber</string>
+    <string name="cd_clear">Hapus</string>
+    <string name="cd_play">Putar</string>
+    <string name="cd_copy">Salin</string>
+    <string name="cd_favorite">Favorit</string>
+    <string name="cd_share">Bagikan</string>
+
+    <string name="cd_voice_fab">Terjemah suara</string>
+    <string name="cd_listening">Mendengarkan</string>
+    <string name="cd_tap_to_speak">Tekan untuk bicara</string>
+    <string name="voice_button_label">Suara</string>
+</resources>

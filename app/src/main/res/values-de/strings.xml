@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">Zurück</string>
+    <string name="cd_menu">Menü</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_confirm">Bestätigen</string>
+    <string name="btn_delete">Löschen</string>
+    <string name="btn_edit">Bearbeiten</string>
+    <string name="btn_download">Herunterladen</string>
+
+    <string name="screen_text_translate_title">Textübersetzung</string>
+    <string name="screen_voice_translate_title">Sprachübersetzung</string>
+    <string name="screen_about_title">Über</string>
+    <string name="screen_choose_language_title">Sprache wählen</string>
+    <string name="screen_offline_models_title">Offline-Übersetzung</string>
+    <string name="screen_history_title">Verlauf</string>
+    <string name="screen_feedback_title">Feedback</string>
+    <string name="screen_email_binding_title">E-Mail</string>
+
+    <string name="home_input_placeholder">Text zum Übersetzen eingeben</string>
+
+    <string name="picker_title_source">Ausgangssprache wählen</string>
+    <string name="picker_title_target">Zielsprache wählen</string>
+    <string name="picker_search_placeholder">Sprache suchen</string>
+
+    <string name="dialog_download_model_title">Offline-Modell herunterladen</string>
+    <string name="dialog_download_model_message">Offline-Modus ist aktiv. Das Modell für \"%1$s\" wurde noch nicht heruntergeladen. Nach dem Download kannst du diese Sprache offline übersetzen (standardmäßig nur über WLAN).</string>
+
+    <string name="badge_offline">Offline</string>
+    <string name="badge_online">Online</string>
+    <string name="badge_downloaded">Heruntergeladen</string>
+    <string name="badge_downloading">Wird heruntergeladen</string>
+    <string name="badge_not_downloaded">Nicht heruntergeladen</string>
+
+    <string name="err_translate_failed">Übersetzung fehlgeschlagen</string>
+    <string name="err_translate_online_request">Übersetzung fehlgeschlagen</string>
+    <string name="err_translate_service">Übersetzungsdienst ist nicht verfügbar</string>
+    <string name="err_translate_network_unavailable">Keine Netzwerkverbindung. Prüfe dein Netzwerk oder aktiviere die Offline-Übersetzung.</string>
+    <string name="err_translate_offline">Offline-Übersetzung fehlgeschlagen</string>
+    <string name="err_translate_with_detail">%1$s: %2$s</string>
+
+    <string name="voice_listening_with_lang">Höre zu… bitte sprich (Sprache: %1$s)</string>
+    <string name="voice_tap_to_start">Tippe unten zum Sprechen</string>
+    <string name="voice_translating">Erkannt – übersetze…</string>
+    <string name="voice_no_content">Keine Sprache erkannt</string>
+    <string name="voice_no_service">Keine Spracherkennung auf diesem Gerät verfügbar</string>
+
+    <string name="err_speech_audio">Audioaufnahmefehler</string>
+    <string name="err_speech_client">Clientfehler</string>
+    <string name="err_speech_permissions">Mikrofonberechtigung fehlt</string>
+    <string name="err_speech_network">Netzwerkfehler</string>
+    <string name="err_speech_network_timeout">Netzwerk-Timeout</string>
+    <string name="err_speech_no_match">Nichts erkannt, bitte erneut versuchen</string>
+    <string name="err_speech_busy">Erkennungsdienst ist beschäftigt, später erneut versuchen</string>
+    <string name="err_speech_server">Serverfehler</string>
+    <string name="err_speech_timeout">Zeitüberschreitung beim Warten auf Sprache</string>
+    <string name="err_speech_general">Spracherkennung fehlgeschlagen (code=%1$d)</string>
+
+    <string name="err_tts_engine_not_available">Keine TTS-Engine auf diesem Gerät installiert</string>
+    <string name="err_tts_playback_failed">Wiedergabe fehlgeschlagen</string>
+    <string name="err_tts_playback_failed_code">Wiedergabe fehlgeschlagen (Fehlercode %1$d)</string>
+    <string name="err_tts_data_missing">TTS-Daten für \"%1$s\" sind nicht installiert. Bitte installiere das Sprachpaket in den Systemeinstellungen.</string>
+    <string name="err_tts_language_not_supported">Aktuelle TTS-Engine unterstützt \"%1$s\" nicht</string>
+    <string name="err_tts_speak_call_failed">TTS-Aufruf fehlgeschlagen</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">E-Mail:</string>
+    <string name="about_privacy_policy">Datenschutz</string>
+    <string name="about_terms_service">Nutzungsbedingungen</string>
+
+    <string name="choose_lang_subtitle">App-Sprache wählen</string>
+
+    <string name="email_binding_headline">Mehr Online-Übersetzungen pro Tag</string>
+    <string name="email_binding_body">Füge eine E-Mail hinzu, die du empfangen kannst. So bleibt die Online-Übersetzung jeden Tag länger verfügbar.</string>
+    <string name="email_binding_placeholder">E-Mail-Adresse</string>
+    <string name="email_binding_save">E-Mail speichern</string>
+    <string name="email_binding_saved">E-Mail gespeichert</string>
+    <string name="email_binding_invalid">Gib eine gültige E-Mail-Adresse ein</string>
+
+    <string name="offline_toggle_title">Offline-Übersetzung</string>
+    <string name="offline_toggle_subtitle">Offline-Modus</string>
+    <string name="offline_section_recently_used">Zuletzt verwendet</string>
+    <string name="offline_section_all_languages">Alle Sprachen</string>
+
+    <string name="history_dialog_tips_title">Hinweis</string>
+    <string name="history_dialog_delete_message">Diese Daten wirklich löschen?</string>
+
+    <string name="feedback_description">Eine Idee oder ein Bug? Schreib uns eine E-Mail, wir antworten bald.</string>
+    <string name="feedback_send_email">E-Mail senden</string>
+    <string name="feedback_good">Gut</string>
+    <string name="feedback_bad">Schlecht</string>
+
+    <string name="drawer_welcome_to">Willkommen bei</string>
+    <string name="drawer_section_settings">Einstellungen</string>
+    <string name="drawer_quick_favorite">Favoriten</string>
+    <string name="drawer_quick_history">Verlauf</string>
+    <string name="drawer_setting_offline">Offline-Übersetzung</string>
+    <string name="drawer_setting_language">Sprache</string>
+    <string name="drawer_setting_email">E-Mail</string>
+    <string name="drawer_setting_feedback">Feedback</string>
+    <string name="drawer_setting_about">Über</string>
+
+    <string name="empty_state_default">Keine Daten</string>
+
+    <string name="cd_play_source">Original abspielen</string>
+    <string name="cd_copy_source">Original kopieren</string>
+    <string name="cd_clear">Löschen</string>
+    <string name="cd_play">Abspielen</string>
+    <string name="cd_copy">Kopieren</string>
+    <string name="cd_favorite">Favorit</string>
+    <string name="cd_share">Teilen</string>
+
+    <string name="cd_voice_fab">Sprachübersetzung</string>
+    <string name="cd_listening">Höre zu</string>
+    <string name="cd_tap_to_speak">Antippen zum Sprechen</string>
+    <string name="voice_button_label">Sprache</string>
+</resources>

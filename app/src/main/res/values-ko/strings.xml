@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">뒤로</string>
+    <string name="cd_menu">메뉴</string>
+    <string name="btn_cancel">취소</string>
+    <string name="btn_confirm">확인</string>
+    <string name="btn_delete">삭제</string>
+    <string name="btn_edit">편집</string>
+    <string name="btn_download">다운로드</string>
+
+    <string name="screen_text_translate_title">텍스트 번역</string>
+    <string name="screen_voice_translate_title">음성 번역</string>
+    <string name="screen_about_title">정보</string>
+    <string name="screen_choose_language_title">언어 선택</string>
+    <string name="screen_offline_models_title">오프라인 번역</string>
+    <string name="screen_history_title">기록</string>
+    <string name="screen_feedback_title">피드백</string>
+    <string name="screen_email_binding_title">이메일</string>
+
+    <string name="home_input_placeholder">번역할 텍스트 입력</string>
+
+    <string name="picker_title_source">원본 언어 선택</string>
+    <string name="picker_title_target">대상 언어 선택</string>
+    <string name="picker_search_placeholder">언어 검색</string>
+
+    <string name="dialog_download_model_title">오프라인 모델 다운로드</string>
+    <string name="dialog_download_model_message">오프라인 모드입니다. \"%1$s\" 모델이 아직 다운로드되지 않았습니다. 다운로드 후에 오프라인으로 번역할 수 있습니다(기본은 Wi-Fi 전용).</string>
+
+    <string name="badge_offline">오프라인</string>
+    <string name="badge_online">온라인</string>
+    <string name="badge_downloaded">다운로드됨</string>
+    <string name="badge_downloading">다운로드 중</string>
+    <string name="badge_not_downloaded">다운로드 안 됨</string>
+
+    <string name="err_translate_failed">번역에 실패했습니다</string>
+    <string name="err_translate_online_request">번역에 실패했습니다</string>
+    <string name="err_translate_service">번역 서비스를 사용할 수 없습니다</string>
+    <string name="err_translate_network_unavailable">네트워크에 연결되어 있지 않습니다. 네트워크를 확인하거나 오프라인 번역을 켜세요.</string>
+    <string name="err_translate_offline">오프라인 번역에 실패했습니다</string>
+    <string name="err_translate_with_detail">%1$s: %2$s</string>
+
+    <string name="voice_listening_with_lang">듣는 중… 말씀해 주세요(언어: %1$s)</string>
+    <string name="voice_tap_to_start">아래 버튼을 눌러 말하기</string>
+    <string name="voice_translating">인식 완료, 번역 중…</string>
+    <string name="voice_no_content">음성을 인식하지 못했습니다</string>
+    <string name="voice_no_service">이 기기에서 음성 인식을 사용할 수 없습니다</string>
+
+    <string name="err_speech_audio">오디오 녹음 오류</string>
+    <string name="err_speech_client">클라이언트 오류</string>
+    <string name="err_speech_permissions">마이크 권한이 없습니다</string>
+    <string name="err_speech_network">네트워크 오류</string>
+    <string name="err_speech_network_timeout">네트워크 시간 초과</string>
+    <string name="err_speech_no_match">음성을 인식하지 못했습니다. 다시 시도해 주세요</string>
+    <string name="err_speech_busy">인식 서비스가 사용 중입니다. 나중에 다시 시도해 주세요</string>
+    <string name="err_speech_server">서버 오류</string>
+    <string name="err_speech_timeout">발화 대기 시간 초과</string>
+    <string name="err_speech_general">음성 인식 실패(code=%1$d)</string>
+
+    <string name="err_tts_engine_not_available">사용 가능한 TTS 엔진이 없습니다</string>
+    <string name="err_tts_playback_failed">음성 재생 실패</string>
+    <string name="err_tts_playback_failed_code">음성 재생 실패(오류 코드 %1$d)</string>
+    <string name="err_tts_data_missing">\"%1$s\" TTS 데이터가 설치되어 있지 않습니다. 시스템 설정에서 음성 팩을 설치하세요</string>
+    <string name="err_tts_language_not_supported">현재 TTS 엔진은 \"%1$s\"을(를) 지원하지 않습니다</string>
+    <string name="err_tts_speak_call_failed">음성 재생 호출 실패</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">이메일:</string>
+    <string name="about_privacy_policy">개인정보 처리방침</string>
+    <string name="about_terms_service">서비스 약관</string>
+
+    <string name="choose_lang_subtitle">앱 언어 선택</string>
+
+    <string name="email_binding_headline">매일 더 넉넉한 온라인 번역</string>
+    <string name="email_binding_body">메일을 받을 수 있는 이메일을 추가하면 온라인 번역을 매일 더 오래 사용할 수 있습니다.</string>
+    <string name="email_binding_placeholder">이메일 주소</string>
+    <string name="email_binding_save">이메일 저장</string>
+    <string name="email_binding_saved">이메일이 저장되었습니다</string>
+    <string name="email_binding_invalid">올바른 이메일 주소를 입력하세요</string>
+
+    <string name="offline_toggle_title">오프라인 번역</string>
+    <string name="offline_toggle_subtitle">오프라인 모드</string>
+    <string name="offline_section_recently_used">최근 사용</string>
+    <string name="offline_section_all_languages">모든 언어</string>
+
+    <string name="history_dialog_tips_title">알림</string>
+    <string name="history_dialog_delete_message">이 데이터를 삭제하시겠습니까?</string>
+
+    <string name="feedback_description">아이디어가 있거나 버그를 발견하셨나요? 이메일로 보내주시면 곧 답변드리겠습니다.</string>
+    <string name="feedback_send_email">이메일 보내기</string>
+    <string name="feedback_good">좋아요</string>
+    <string name="feedback_bad">별로예요</string>
+
+    <string name="drawer_welcome_to">환영합니다</string>
+    <string name="drawer_section_settings">설정</string>
+    <string name="drawer_quick_favorite">즐겨찾기</string>
+    <string name="drawer_quick_history">기록</string>
+    <string name="drawer_setting_offline">오프라인 번역</string>
+    <string name="drawer_setting_language">언어</string>
+    <string name="drawer_setting_email">이메일</string>
+    <string name="drawer_setting_feedback">피드백</string>
+    <string name="drawer_setting_about">정보</string>
+
+    <string name="empty_state_default">데이터가 없습니다</string>
+
+    <string name="cd_play_source">원본 재생</string>
+    <string name="cd_copy_source">원본 복사</string>
+    <string name="cd_clear">지우기</string>
+    <string name="cd_play">재생</string>
+    <string name="cd_copy">복사</string>
+    <string name="cd_favorite">즐겨찾기</string>
+    <string name="cd_share">공유</string>
+
+    <string name="cd_voice_fab">음성 번역</string>
+    <string name="cd_listening">듣는 중</string>
+    <string name="cd_tap_to_speak">눌러서 말하기</string>
+    <string name="voice_button_label">음성</string>
+</resources>

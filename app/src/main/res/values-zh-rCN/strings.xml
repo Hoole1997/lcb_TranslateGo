@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">返回</string>
+    <string name="cd_menu">菜单</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_confirm">确认</string>
+    <string name="btn_delete">删除</string>
+    <string name="btn_edit">编辑</string>
+    <string name="btn_download">下载</string>
+
+    <string name="screen_text_translate_title">文本翻译</string>
+    <string name="screen_voice_translate_title">语音翻译</string>
+    <string name="screen_about_title">关于</string>
+    <string name="screen_choose_language_title">选择语言</string>
+    <string name="screen_offline_models_title">离线翻译</string>
+    <string name="screen_history_title">历史记录</string>
+    <string name="screen_feedback_title">反馈</string>
+    <string name="screen_email_binding_title">绑定邮箱</string>
+
+    <string name="home_input_placeholder">输入要翻译的文本</string>
+
+    <string name="picker_title_source">选择源语言</string>
+    <string name="picker_title_target">选择目标语言</string>
+    <string name="picker_search_placeholder">搜索语言</string>
+
+    <string name="dialog_download_model_title">下载离线模型</string>
+    <string name="dialog_download_model_message">当前为离线模式，「%1$s」的离线模型还未下载。下载完成后即可使用该语言进行离线翻译（默认仅在 Wi-Fi 下下载）。</string>
+
+    <string name="badge_offline">离线</string>
+    <string name="badge_online">在线</string>
+    <string name="badge_downloaded">已下载</string>
+    <string name="badge_downloading">下载中</string>
+    <string name="badge_not_downloaded">未下载</string>
+
+    <string name="err_translate_failed">翻译失败</string>
+    <string name="err_translate_online_request">翻译失败</string>
+    <string name="err_translate_service">翻译服务暂不可用</string>
+    <string name="err_translate_network_unavailable">网络不可用，请检查网络或开启离线翻译</string>
+    <string name="err_translate_offline">离线翻译失败</string>
+    <string name="err_translate_with_detail">%1$s：%2$s</string>
+
+    <string name="voice_listening_with_lang">正在聆听…请说话（语言：%1$s）</string>
+    <string name="voice_tap_to_start">点击下方按钮开始说话</string>
+    <string name="voice_translating">识别完成，正在翻译…</string>
+    <string name="voice_no_content">没有识别到语音内容</string>
+    <string name="voice_no_service">当前设备没有可用的语音识别服务</string>
+
+    <string name="err_speech_audio">音频录制错误</string>
+    <string name="err_speech_client">客户端错误</string>
+    <string name="err_speech_permissions">缺少录音权限</string>
+    <string name="err_speech_network">网络错误</string>
+    <string name="err_speech_network_timeout">网络超时</string>
+    <string name="err_speech_no_match">没有识别到内容，请再试一次</string>
+    <string name="err_speech_busy">识别服务忙，请稍后重试</string>
+    <string name="err_speech_server">服务器错误</string>
+    <string name="err_speech_timeout">等待说话超时</string>
+    <string name="err_speech_general">语音识别失败（code=%1$d）</string>
+
+    <string name="err_tts_engine_not_available">设备未安装可用的 TTS 引擎</string>
+    <string name="err_tts_playback_failed">语音播放失败</string>
+    <string name="err_tts_playback_failed_code">语音播放失败（错误码 %1$d）</string>
+    <string name="err_tts_data_missing">「%1$s」TTS 数据未安装，请到系统设置安装语音包</string>
+    <string name="err_tts_language_not_supported">当前 TTS 引擎不支持「%1$s」</string>
+    <string name="err_tts_speak_call_failed">语音播放调用失败</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">邮箱：</string>
+    <string name="about_privacy_policy">隐私政策</string>
+    <string name="about_terms_service">服务条款</string>
+
+    <string name="choose_lang_subtitle">选择应用语言</string>
+
+    <string name="email_binding_headline">每天多一些在线翻译</string>
+    <string name="email_binding_body">绑定一个能收到邮件的邮箱，可以让在线翻译每天使用得更久。</string>
+    <string name="email_binding_placeholder">邮箱地址</string>
+    <string name="email_binding_save">保存邮箱</string>
+    <string name="email_binding_saved">邮箱已保存</string>
+    <string name="email_binding_invalid">请输入有效的邮箱地址</string>
+
+    <string name="offline_toggle_title">离线翻译</string>
+    <string name="offline_toggle_subtitle">离线模式</string>
+    <string name="offline_section_recently_used">最近使用</string>
+    <string name="offline_section_all_languages">所有语言</string>
+
+    <string name="history_dialog_tips_title">提示</string>
+    <string name="history_dialog_delete_message">确定要删除这条数据吗？</string>
+
+    <string name="feedback_description">有想法或发现 Bug？发邮件给我们，我们会尽快回复。</string>
+    <string name="feedback_send_email">发送邮件</string>
+    <string name="feedback_good">满意</string>
+    <string name="feedback_bad">不满意</string>
+
+    <string name="drawer_welcome_to">欢迎使用</string>
+    <string name="drawer_section_settings">设置</string>
+    <string name="drawer_quick_favorite">收藏</string>
+    <string name="drawer_quick_history">历史记录</string>
+    <string name="drawer_setting_offline">离线翻译</string>
+    <string name="drawer_setting_language">语言</string>
+    <string name="drawer_setting_email">绑定邮箱</string>
+    <string name="drawer_setting_feedback">反馈</string>
+    <string name="drawer_setting_about">关于</string>
+
+    <string name="empty_state_default">暂无数据</string>
+
+    <string name="cd_play_source">播放原文</string>
+    <string name="cd_copy_source">复制原文</string>
+    <string name="cd_clear">清除</string>
+    <string name="cd_play">播放</string>
+    <string name="cd_copy">复制</string>
+    <string name="cd_favorite">收藏</string>
+    <string name="cd_share">分享</string>
+
+    <string name="cd_voice_fab">语音翻译</string>
+    <string name="cd_listening">聆听中</string>
+    <string name="cd_tap_to_speak">点击说话</string>
+    <string name="voice_button_label">语音</string>
+</resources>

@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_menu">Menu</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_confirm">Sahkan</string>
+    <string name="btn_delete">Padam</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_download">Muat turun</string>
+
+    <string name="screen_text_translate_title">Terjemah Teks</string>
+    <string name="screen_voice_translate_title">Terjemah Suara</string>
+    <string name="screen_about_title">Tentang</string>
+    <string name="screen_choose_language_title">Pilih Bahasa</string>
+    <string name="screen_offline_models_title">Terjemahan luar talian</string>
+    <string name="screen_history_title">Sejarah</string>
+    <string name="screen_feedback_title">Maklum Balas</string>
+    <string name="screen_email_binding_title">E-mel</string>
+
+    <string name="home_input_placeholder">Taip teks untuk diterjemahkan</string>
+
+    <string name="picker_title_source">Pilih bahasa sumber</string>
+    <string name="picker_title_target">Pilih bahasa sasaran</string>
+    <string name="picker_search_placeholder">Cari bahasa</string>
+
+    <string name="dialog_download_model_title">Muat turun model luar talian</string>
+    <string name="dialog_download_model_message">Mod luar talian dihidupkan. Model \"%1$s\" belum dimuat turun. Selepas dimuat turun, anda boleh menterjemah secara luar talian (lalai hanya Wi-Fi).</string>
+
+    <string name="badge_offline">Luar talian</string>
+    <string name="badge_online">Dalam talian</string>
+    <string name="badge_downloaded">Dimuat turun</string>
+    <string name="badge_downloading">Memuat turun</string>
+    <string name="badge_not_downloaded">Belum dimuat turun</string>
+
+    <string name="err_translate_failed">Terjemahan gagal</string>
+    <string name="err_translate_online_request">Terjemahan gagal</string>
+    <string name="err_translate_service">Perkhidmatan terjemahan tidak tersedia</string>
+    <string name="err_translate_network_unavailable">Tiada sambungan rangkaian. Semak rangkaian anda atau hidupkan terjemahan luar talian.</string>
+    <string name="err_translate_offline">Terjemahan luar talian gagal</string>
+    <string name="err_translate_with_detail">%1$s: %2$s</string>
+
+    <string name="voice_listening_with_lang">Mendengar… sila bercakap (bahasa: %1$s)</string>
+    <string name="voice_tap_to_start">Ketuk butang di bawah untuk bercakap</string>
+    <string name="voice_translating">Pengecaman selesai, menterjemah…</string>
+    <string name="voice_no_content">Tiada suara dikenali</string>
+    <string name="voice_no_service">Tiada perkhidmatan pengecaman suara di peranti ini</string>
+
+    <string name="err_speech_audio">Ralat rakaman audio</string>
+    <string name="err_speech_client">Ralat klien</string>
+    <string name="err_speech_permissions">Tiada kebenaran mikrofon</string>
+    <string name="err_speech_network">Ralat rangkaian</string>
+    <string name="err_speech_network_timeout">Rangkaian tamat masa</string>
+    <string name="err_speech_no_match">Tidak dikenali, sila cuba lagi</string>
+    <string name="err_speech_busy">Perkhidmatan sibuk, cuba lagi sebentar nanti</string>
+    <string name="err_speech_server">Ralat pelayan</string>
+    <string name="err_speech_timeout">Tamat masa menunggu suara</string>
+    <string name="err_speech_general">Pengecaman suara gagal (code=%1$d)</string>
+
+    <string name="err_tts_engine_not_available">Tiada enjin TTS tersedia di peranti ini</string>
+    <string name="err_tts_playback_failed">Main balik suara gagal</string>
+    <string name="err_tts_playback_failed_code">Main balik suara gagal (kod ralat %1$d)</string>
+    <string name="err_tts_data_missing">Data TTS untuk \"%1$s\" belum dipasang. Sila pasang pakej suara dalam tetapan sistem.</string>
+    <string name="err_tts_language_not_supported">Enjin TTS semasa tidak menyokong \"%1$s\"</string>
+    <string name="err_tts_speak_call_failed">Panggilan TTS gagal</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">E-mel:</string>
+    <string name="about_privacy_policy">Dasar Privasi</string>
+    <string name="about_terms_service">Syarat Perkhidmatan</string>
+
+    <string name="choose_lang_subtitle">Pilih bahasa aplikasi</string>
+
+    <string name="email_binding_headline">Lebih banyak terjemahan dalam talian setiap hari</string>
+    <string name="email_binding_body">Tambah e-mel yang boleh anda terima. Ini membantu terjemahan dalam talian tersedia lebih lama setiap hari.</string>
+    <string name="email_binding_placeholder">Alamat e-mel</string>
+    <string name="email_binding_save">Simpan E-mel</string>
+    <string name="email_binding_saved">E-mel disimpan</string>
+    <string name="email_binding_invalid">Masukkan alamat e-mel yang sah</string>
+
+    <string name="offline_toggle_title">Terjemahan Luar Talian</string>
+    <string name="offline_toggle_subtitle">Mod luar talian</string>
+    <string name="offline_section_recently_used">Baru-baru ini</string>
+    <string name="offline_section_all_languages">Semua Bahasa</string>
+
+    <string name="history_dialog_tips_title">Petua</string>
+    <string name="history_dialog_delete_message">Adakah anda pasti mahu memadamkan data ini?</string>
+
+    <string name="feedback_description">Ada idea atau pepijat? Hantar e-mel kepada kami dan kami akan segera membalas.</string>
+    <string name="feedback_send_email">Hantar E-mel</string>
+    <string name="feedback_good">Baik</string>
+    <string name="feedback_bad">Buruk</string>
+
+    <string name="drawer_welcome_to">Selamat datang ke</string>
+    <string name="drawer_section_settings">Tetapan</string>
+    <string name="drawer_quick_favorite">Kegemaran</string>
+    <string name="drawer_quick_history">Sejarah</string>
+    <string name="drawer_setting_offline">Terjemahan Luar Talian</string>
+    <string name="drawer_setting_language">Bahasa</string>
+    <string name="drawer_setting_email">E-mel</string>
+    <string name="drawer_setting_feedback">Maklum Balas</string>
+    <string name="drawer_setting_about">Tentang</string>
+
+    <string name="empty_state_default">Tiada data</string>
+
+    <string name="cd_play_source">Mainkan sumber</string>
+    <string name="cd_copy_source">Salin sumber</string>
+    <string name="cd_clear">Kosongkan</string>
+    <string name="cd_play">Main</string>
+    <string name="cd_copy">Salin</string>
+    <string name="cd_favorite">Kegemaran</string>
+    <string name="cd_share">Kongsi</string>
+
+    <string name="cd_voice_fab">Terjemah suara</string>
+    <string name="cd_listening">Mendengar</string>
+    <string name="cd_tap_to_speak">Ketuk untuk bercakap</string>
+    <string name="voice_button_label">Suara</string>
+</resources>

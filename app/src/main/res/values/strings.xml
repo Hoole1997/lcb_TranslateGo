@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name" translatable="false">TranslateGo</string>
+
+    <!-- Common -->
+    <string name="cd_back">Back</string>
+    <string name="cd_menu">Menu</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_download">Download</string>
+
+    <!-- Screen titles -->
+    <string name="screen_text_translate_title">Text Translate</string>
+    <string name="screen_voice_translate_title">Voice Translate</string>
+    <string name="screen_about_title">About</string>
+    <string name="screen_choose_language_title">Choose Language</string>
+    <string name="screen_offline_models_title">Offline translation</string>
+    <string name="screen_history_title">History</string>
+    <string name="screen_feedback_title">Feedback</string>
+    <string name="screen_email_binding_title">Email</string>
+
+    <!-- Home -->
+    <string name="home_input_placeholder">Type text to translate</string>
+
+    <!-- Language picker -->
+    <string name="picker_title_source">Select source language</string>
+    <string name="picker_title_target">Select target language</string>
+    <string name="picker_search_placeholder">Search Language</string>
+
+    <!-- Download dialog -->
+    <string name="dialog_download_model_title">Download offline model</string>
+    <string name="dialog_download_model_message">Offline mode is on. The model for \"%1$s\" hasn\'t been downloaded yet. After downloading you can translate this language offline (Wi-Fi only by default).</string>
+
+    <!-- Engine / model badges -->
+    <string name="badge_offline">Offline</string>
+    <string name="badge_online">Online</string>
+    <string name="badge_downloaded">Downloaded</string>
+    <string name="badge_downloading">Downloading</string>
+    <string name="badge_not_downloaded">Not downloaded</string>
+
+    <!-- Translation errors -->
+    <string name="err_translate_failed">Translation failed</string>
+    <string name="err_translate_online_request">Translation failed</string>
+    <string name="err_translate_service">Translation service is unavailable</string>
+    <string name="err_translate_network_unavailable">No network connection. Check your network or turn on offline translation.</string>
+    <string name="err_translate_offline">Offline translation failed</string>
+    <string name="err_translate_with_detail">%1$s: %2$s</string>
+
+    <!-- Voice translate -->
+    <string name="voice_listening_with_lang">Listening… please speak (language: %1$s)</string>
+    <string name="voice_tap_to_start">Tap the button below to speak</string>
+    <string name="voice_translating">Recognized — translating…</string>
+    <string name="voice_no_content">No speech detected</string>
+    <string name="voice_no_service">No speech recognition service available on this device</string>
+
+    <!-- Speech errors -->
+    <string name="err_speech_audio">Audio recording error</string>
+    <string name="err_speech_client">Client error</string>
+    <string name="err_speech_permissions">Microphone permission denied</string>
+    <string name="err_speech_network">Network error</string>
+    <string name="err_speech_network_timeout">Network timeout</string>
+    <string name="err_speech_no_match">Couldn\'t recognize what you said. Please try again.</string>
+    <string name="err_speech_busy">Recognition service is busy, please try again later</string>
+    <string name="err_speech_server">Server error</string>
+    <string name="err_speech_timeout">Timed out waiting for speech</string>
+    <string name="err_speech_general">Speech recognition failed (code=%1$d)</string>
+
+    <!-- TTS errors -->
+    <string name="err_tts_engine_not_available">No TTS engine installed on this device</string>
+    <string name="err_tts_playback_failed">Speech playback failed</string>
+    <string name="err_tts_playback_failed_code">Speech playback failed (error %1$d)</string>
+    <string name="err_tts_data_missing">TTS data for \"%1$s\" is not installed. Please install the voice pack in system settings.</string>
+    <string name="err_tts_language_not_supported">Current TTS engine doesn\'t support \"%1$s\"</string>
+    <string name="err_tts_speak_call_failed">Speech playback call failed</string>
+
+    <!-- About -->
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">Email:</string>
+    <string name="about_privacy_policy">Privacy Policy</string>
+    <string name="about_terms_service">Terms of Service</string>
+
+    <!-- Choose language -->
+    <string name="choose_lang_subtitle">Select your app language</string>
+
+    <!-- Email binding -->
+    <string name="email_binding_headline">Enjoy more online translation each day</string>
+    <string name="email_binding_body">Add an email you can receive mail at. It helps keep online translation available for longer each day.</string>
+    <string name="email_binding_placeholder">Email address</string>
+    <string name="email_binding_save">Save Email</string>
+    <string name="email_binding_saved">Email saved</string>
+    <string name="email_binding_invalid">Enter a valid email address</string>
+
+    <!-- Offline models -->
+    <string name="offline_toggle_title">Offline Translation</string>
+    <string name="offline_toggle_subtitle">Offline mode</string>
+    <string name="offline_section_recently_used">Recently Used</string>
+    <string name="offline_section_all_languages">All Languages</string>
+
+    <!-- History -->
+    <string name="history_dialog_tips_title">Tips</string>
+    <string name="history_dialog_delete_message">Are you sure you want to delete this data?</string>
+
+    <!-- Feedback -->
+    <string name="feedback_description">Got an idea or a bug? Send us an email and we\'ll get back to you soon.</string>
+    <string name="feedback_send_email">Send Email</string>
+    <string name="feedback_good">Good</string>
+    <string name="feedback_bad">Bad</string>
+
+    <!-- Drawer -->
+    <string name="drawer_welcome_to">Welcome to</string>
+    <string name="drawer_app_subtitle" translatable="false">Voice &amp; Photo</string>
+    <string name="drawer_section_settings">Settings</string>
+    <string name="drawer_quick_favorite">Favorite</string>
+    <string name="drawer_quick_history">History</string>
+    <string name="drawer_setting_offline">Offline Translation</string>
+    <string name="drawer_setting_language">Language</string>
+    <string name="drawer_setting_email">Email</string>
+    <string name="drawer_setting_feedback">Feedback</string>
+    <string name="drawer_setting_about">About</string>
+
+    <!-- Empty state -->
+    <string name="empty_state_default">No More Data</string>
+
+    <!-- Translation result card content descriptions -->
+    <string name="cd_play_source">Play source</string>
+    <string name="cd_copy_source">Copy source</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_copy">Copy</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_share">Share</string>
+
+    <!-- Voice button -->
+    <string name="cd_voice_fab">Voice translate</string>
+    <string name="cd_listening">Listening</string>
+    <string name="cd_tap_to_speak">Tap to speak</string>
+    <string name="voice_button_label">Voice</string>
+</resources>

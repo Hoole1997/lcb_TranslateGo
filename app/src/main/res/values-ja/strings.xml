@@ -1,0 +1,116 @@
+<resources>
+    <string name="cd_back">戻る</string>
+    <string name="cd_menu">メニュー</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_confirm">確定</string>
+    <string name="btn_delete">削除</string>
+    <string name="btn_edit">編集</string>
+    <string name="btn_download">ダウンロード</string>
+
+    <string name="screen_text_translate_title">テキスト翻訳</string>
+    <string name="screen_voice_translate_title">音声翻訳</string>
+    <string name="screen_about_title">アプリについて</string>
+    <string name="screen_choose_language_title">言語を選択</string>
+    <string name="screen_offline_models_title">オフライン翻訳</string>
+    <string name="screen_history_title">履歴</string>
+    <string name="screen_feedback_title">フィードバック</string>
+    <string name="screen_email_binding_title">メール</string>
+
+    <string name="home_input_placeholder">翻訳するテキストを入力</string>
+
+    <string name="picker_title_source">翻訳元の言語を選択</string>
+    <string name="picker_title_target">翻訳先の言語を選択</string>
+    <string name="picker_search_placeholder">言語を検索</string>
+
+    <string name="dialog_download_model_title">オフラインモデルをダウンロード</string>
+    <string name="dialog_download_model_message">オフラインモードです。「%1$s」のモデルがまだダウンロードされていません。ダウンロード後にオフラインで翻訳できます（既定では Wi-Fi のみ）。</string>
+
+    <string name="badge_offline">オフライン</string>
+    <string name="badge_online">オンライン</string>
+    <string name="badge_downloaded">ダウンロード済み</string>
+    <string name="badge_downloading">ダウンロード中</string>
+    <string name="badge_not_downloaded">未ダウンロード</string>
+
+    <string name="err_translate_failed">翻訳に失敗しました</string>
+    <string name="err_translate_online_request">翻訳に失敗しました</string>
+    <string name="err_translate_service">翻訳サービスを利用できません</string>
+    <string name="err_translate_network_unavailable">ネットワークに接続できません。接続を確認するか、オフライン翻訳をオンにしてください。</string>
+    <string name="err_translate_offline">オフライン翻訳に失敗しました</string>
+    <string name="err_translate_with_detail">%1$s：%2$s</string>
+
+    <string name="voice_listening_with_lang">聞いています…話してください（言語：%1$s）</string>
+    <string name="voice_tap_to_start">下のボタンをタップして話してください</string>
+    <string name="voice_translating">認識完了、翻訳中…</string>
+    <string name="voice_no_content">音声を認識できませんでした</string>
+    <string name="voice_no_service">この端末では音声認識を利用できません</string>
+
+    <string name="err_speech_audio">音声録音エラー</string>
+    <string name="err_speech_client">クライアントエラー</string>
+    <string name="err_speech_permissions">マイクの権限がありません</string>
+    <string name="err_speech_network">ネットワークエラー</string>
+    <string name="err_speech_network_timeout">ネットワークタイムアウト</string>
+    <string name="err_speech_no_match">認識できませんでした。もう一度お試しください</string>
+    <string name="err_speech_busy">認識サービスがビジー状態です。しばらくしてから再試行してください</string>
+    <string name="err_speech_server">サーバーエラー</string>
+    <string name="err_speech_timeout">発話待ちのタイムアウト</string>
+    <string name="err_speech_general">音声認識に失敗しました（code=%1$d）</string>
+
+    <string name="err_tts_engine_not_available">利用可能な TTS エンジンが見つかりません</string>
+    <string name="err_tts_playback_failed">音声再生に失敗しました</string>
+    <string name="err_tts_playback_failed_code">音声再生に失敗しました（エラーコード %1$d）</string>
+    <string name="err_tts_data_missing">「%1$s」の TTS データがありません。システム設定から音声パックをインストールしてください</string>
+    <string name="err_tts_language_not_supported">現在の TTS エンジンは「%1$s」をサポートしていません</string>
+    <string name="err_tts_speak_call_failed">音声再生の呼び出しに失敗しました</string>
+
+    <string name="about_release_date">2026.04.30</string>
+    <string name="about_email_label">メール：</string>
+    <string name="about_privacy_policy">プライバシーポリシー</string>
+    <string name="about_terms_service">利用規約</string>
+
+    <string name="choose_lang_subtitle">アプリの言語を選択</string>
+
+    <string name="email_binding_headline">毎日のオンライン翻訳をもっと使いやすく</string>
+    <string name="email_binding_body">受信できるメールアドレスを追加すると、オンライン翻訳を毎日より長く使えます。</string>
+    <string name="email_binding_placeholder">メールアドレス</string>
+    <string name="email_binding_save">メールを保存</string>
+    <string name="email_binding_saved">メールを保存しました</string>
+    <string name="email_binding_invalid">有効なメールアドレスを入力してください</string>
+
+    <string name="offline_toggle_title">オフライン翻訳</string>
+    <string name="offline_toggle_subtitle">オフラインモード</string>
+    <string name="offline_section_recently_used">最近使った言語</string>
+    <string name="offline_section_all_languages">すべての言語</string>
+
+    <string name="history_dialog_tips_title">お知らせ</string>
+    <string name="history_dialog_delete_message">このデータを削除してもよろしいですか？</string>
+
+    <string name="feedback_description">アイデアや不具合がありますか？メールでお寄せください。すぐに返信します。</string>
+    <string name="feedback_send_email">メールを送る</string>
+    <string name="feedback_good">良い</string>
+    <string name="feedback_bad">悪い</string>
+
+    <string name="drawer_welcome_to">ようこそ</string>
+    <string name="drawer_section_settings">設定</string>
+    <string name="drawer_quick_favorite">お気に入り</string>
+    <string name="drawer_quick_history">履歴</string>
+    <string name="drawer_setting_offline">オフライン翻訳</string>
+    <string name="drawer_setting_language">言語</string>
+    <string name="drawer_setting_email">メール</string>
+    <string name="drawer_setting_feedback">フィードバック</string>
+    <string name="drawer_setting_about">アプリについて</string>
+
+    <string name="empty_state_default">データがありません</string>
+
+    <string name="cd_play_source">原文を再生</string>
+    <string name="cd_copy_source">原文をコピー</string>
+    <string name="cd_clear">クリア</string>
+    <string name="cd_play">再生</string>
+    <string name="cd_copy">コピー</string>
+    <string name="cd_favorite">お気に入り</string>
+    <string name="cd_share">共有</string>
+
+    <string name="cd_voice_fab">音声翻訳</string>
+    <string name="cd_listening">聞いています</string>
+    <string name="cd_tap_to_speak">タップして話す</string>
+    <string name="voice_button_label">音声</string>
+</resources>
