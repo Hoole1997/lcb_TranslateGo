@@ -51,7 +51,7 @@ ext {
 
     // 应用版本配置
     app = [applicationId: "com.translatego.voice.tool",
-           compileSdk   : 35,
+           compileSdk   : 36,
            minSdk       : 26,
            targetSdk    : 36,
            versionCode  : 1,
