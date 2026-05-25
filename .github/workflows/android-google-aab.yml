@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  packages: read
 
 concurrency:
   group: google-aab-main
@@ -27,12 +28,10 @@ jobs:
       KEY_PASSWORD: google123456
       GRADLE_JVM_ARGS: -Xmx6144m -XX:MaxMetaspaceSize=1024m -XX:+UseParallelGC -Dfile.encoding=UTF-8
       KOTLIN_DAEMON_JVM_ARGS: -Xmx1024m
-      GH_PACKAGES_USER: ${{ secrets.GH_PACKAGES_USER }}
-      GH_PACKAGES_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN }}
-      ANDROID_SIGNING_STORE_FILE: app/src/google/google-release.keystore
-      ANDROID_SIGNING_STORE_PASSWORD: google123456
-      ANDROID_SIGNING_KEY_ALIAS: google
-      ANDROID_SIGNING_KEY_PASSWORD: google123456
+      GITHUB_ACTOR: ${{ github.actor }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_PACKAGES_USER: ${{ secrets.GH_PACKAGES_USER || github.actor }}
+      GH_PACKAGES_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN || secrets.GITHUB_TOKEN }}
 
     steps:
       - name: Checkout main
@@ -49,6 +48,46 @@ jobs:
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-disabled: true
+
+      - name: Validate GitHub Packages credentials
+        run: |
+          set -euo pipefail
+
+          if [ -z "${GH_PACKAGES_USER:-}" ]; then
+            echo "::error::Missing GitHub Packages user. Configure GH_PACKAGES_USER or rely on github.actor."
+            exit 1
+          fi
+
+          if [ -z "${GH_PACKAGES_TOKEN:-}" ]; then
+            echo "::error::Missing GitHub Packages token. Configure GH_PACKAGES_TOKEN or rely on GITHUB_TOKEN."
+            exit 1
+          fi
+
+          echo "GitHub Packages user: ${GH_PACKAGES_USER}"
+          echo "GitHub Packages token: configured"
+
+      - name: Check GitHub Packages access
+        run: |
+          set -euo pipefail
+
+          POM_URL="https://maven.pkg.github.com/toukaRemax/remax_sdk/com/github/toukaremax/core/1.0.11/core-1.0.11.pom"
+          HTTP_CODE="$(curl \
+            --silent \
+            --show-error \
+            --location \
+            --output /dev/null \
+            --write-out "%{http_code}" \
+            --user "${GH_PACKAGES_USER}:${GH_PACKAGES_TOKEN}" \
+            "$POM_URL")"
+
+          if [ "$HTTP_CODE" != "200" ]; then
+            echo "::error::Cannot read GitHub Packages dependency metadata. HTTP status: $HTTP_CODE. Check GH_PACKAGES_USER/GH_PACKAGES_TOKEN permissions for toukaRemax/remax_sdk."
+            exit 1
+          fi
+
+          echo "GitHub Packages access check passed."
 
       - name: Ensure google release keystore exists
         id: ensure_keystore
@@ -96,6 +135,14 @@ jobs:
 
       - name: Grant Gradle wrapper permission
         run: chmod +x ./gradlew
+
+      - name: Clean Gradle transform cache
+        run: |
+          set -euo pipefail
+
+          rm -rf "$HOME/.gradle/caches"/*/transforms
+          rm -rf "$HOME/.gradle/caches"/transforms-*
+          echo "Gradle transform cache cleaned."
 
       - name: Configure CI Gradle properties
         run: |
@@ -150,6 +197,11 @@ jobs:
           echo "aab_name=$AAB_NAME" >> "$GITHUB_OUTPUT"
 
       - name: Build signed googleRelease AAB
+        env:
+          ANDROID_SIGNING_STORE_FILE: ${{ env.KEYSTORE_GRADLE_PATH }}
+          ANDROID_SIGNING_STORE_PASSWORD: ${{ env.KEYSTORE_PASSWORD }}
+          ANDROID_SIGNING_KEY_ALIAS: ${{ env.KEYSTORE_ALIAS }}
+          ANDROID_SIGNING_KEY_PASSWORD: ${{ env.KEY_PASSWORD }}
         run: |
           set -euo pipefail
           COMMON_GRADLE_ARGS=(
