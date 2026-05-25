@@ -92,7 +92,13 @@ val hasGoogleReleaseSigning = googleReleaseKeystoreFile.isFile &&
     googleReleaseKeyPassword.isNotEmpty()
 val requiresGoogleReleaseSigning = gradle.startParameter.taskNames.any { taskName ->
     val lowerTaskName = taskName.lowercase()
-    lowerTaskName.contains("google") && lowerTaskName.contains("release")
+    lowerTaskName.contains("google") &&
+        lowerTaskName.contains("release") &&
+        (
+            lowerTaskName.contains("assemble") ||
+                lowerTaskName.contains("bundle") ||
+                lowerTaskName.contains("package")
+        )
 }
 val googleReleaseAabName = "translatego_release_$resolvedVersionName.aab"
 val releaseMinifyEnabled = booleanGradleProperty("android.release.minifyEnabled", true)

@@ -29,6 +29,10 @@ jobs:
       KOTLIN_DAEMON_JVM_ARGS: -Xmx1024m
       GH_PACKAGES_USER: ${{ secrets.GH_PACKAGES_USER }}
       GH_PACKAGES_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN }}
+      ANDROID_SIGNING_STORE_FILE: app/src/google/google-release.keystore
+      ANDROID_SIGNING_STORE_PASSWORD: google123456
+      ANDROID_SIGNING_KEY_ALIAS: google
+      ANDROID_SIGNING_KEY_PASSWORD: google123456
 
     steps:
       - name: Checkout main
@@ -146,11 +150,6 @@ jobs:
           echo "aab_name=$AAB_NAME" >> "$GITHUB_OUTPUT"
 
       - name: Build signed googleRelease AAB
-        env:
-          ANDROID_SIGNING_STORE_FILE: ${{ env.KEYSTORE_GRADLE_PATH }}
-          ANDROID_SIGNING_STORE_PASSWORD: ${{ env.KEYSTORE_PASSWORD }}
-          ANDROID_SIGNING_KEY_ALIAS: ${{ env.KEYSTORE_ALIAS }}
-          ANDROID_SIGNING_KEY_PASSWORD: ${{ env.KEY_PASSWORD }}
         run: |
           set -euo pipefail
           COMMON_GRADLE_ARGS=(
