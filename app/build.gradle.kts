@@ -1,3 +1,61 @@
+import org.gradle.api.artifacts.transform.InputArtifact
+import org.gradle.api.artifacts.transform.TransformAction
+import org.gradle.api.artifacts.transform.TransformOutputs
+import org.gradle.api.artifacts.transform.TransformParameters
+import org.gradle.api.attributes.Attribute
+import org.gradle.api.file.FileSystemLocation
+import org.gradle.api.provider.Provider
+import java.io.ByteArrayOutputStream
+import java.util.zip.ZipEntry
+import java.util.zip.ZipInputStream
+import java.util.zip.ZipOutputStream
+
+abstract class StripDuplicateR8AnnotationTransform : TransformAction<TransformParameters.None> {
+    companion object {
+        private const val DUPLICATE_R8_ANNOTATION = "com/android/tools/r8/annotations/LambdaMethod.class"
+    }
+
+    @get:InputArtifact
+    abstract val inputArtifact: Provider<FileSystemLocation>
+
+    override fun transform(outputs: TransformOutputs) {
+        val input = inputArtifact.get().asFile
+        val output = outputs.file("${input.nameWithoutExtension}-stripped.aar")
+
+        ZipInputStream(input.inputStream().buffered()).use { aarInput ->
+            ZipOutputStream(output.outputStream().buffered()).use { aarOutput ->
+                generateSequence { aarInput.nextEntry }.forEach { entry ->
+                    aarOutput.putNextEntry(ZipEntry(entry.name))
+                    if (entry.name == "classes.jar") {
+                        aarOutput.write(stripDuplicateClass(aarInput.readBytes()))
+                    } else if (!entry.isDirectory) {
+                        aarInput.copyTo(aarOutput)
+                    }
+                    aarOutput.closeEntry()
+                }
+            }
+        }
+    }
+
+    private fun stripDuplicateClass(classesJarBytes: ByteArray): ByteArray {
+        val output = ByteArrayOutputStream()
+        ZipInputStream(classesJarBytes.inputStream()).use { classesJar ->
+            ZipOutputStream(output).use { jarOutput ->
+                generateSequence { classesJar.nextEntry }.forEach { entry ->
+                    if (entry.name != DUPLICATE_R8_ANNOTATION) {
+                        jarOutput.putNextEntry(ZipEntry(entry.name))
+                        if (!entry.isDirectory) {
+                            classesJar.copyTo(jarOutput)
+                        }
+                        jarOutput.closeEntry()
+                    }
+                }
+            }
+        }
+        return output.toByteArray()
+    }
+}
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -7,6 +65,18 @@ plugins {
     alias(libs.plugins.room)
     alias(libs.plugins.google.gms.google.services)
     alias(libs.plugins.google.firebase.crashlytics)
+}
+
+val artifactType = Attribute.of("artifactType", String::class.java)
+val strippedMmmob by configurations.creating {
+    isCanBeConsumed = false
+    isCanBeResolved = true
+    attributes.attribute(artifactType, "mmmob-stripped-aar")
+}
+
+dependencies.registerTransform(StripDuplicateR8AnnotationTransform::class) {
+    from.attribute(artifactType, "aar")
+    to.attribute(artifactType, "mmmob-stripped-aar")
 }
 
 @Suppress("UNCHECKED_CAST")
@@ -311,13 +381,19 @@ dependencies {
 //    implementation(project(":core"))
     implementation(project(":metrics"))
     implementation("com.github.toukaremax:core:1.0.12")
-    implementation("com.github.toukaremax:bill:1.0.47") {
+    implementation("com.github.toukaremax:bill:lcsdk-support1.4-1.1") {
         // Launcher SDK provides com.unity3d.ads-mediation:mediation-sdk:9.2.0.
         // Exclude bill's older IronSource mediation SDK to avoid duplicate classes.
         exclude(group = "com.ironsource.sdk", module = "mediationsdk")
     }
-    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.8")
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.2")
+    add(strippedMmmob.name, "com.mmmob:dev_2:1.0.10")
+    implementation(files(strippedMmmob))
+    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.9") {
+        exclude(group = "com.mmmob", module = "dev_2")
+    }
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.3") {
+        exclude(group = "com.mmmob", module = "dev_2")
+    }
 
     // —— 业务依赖（TranslateGo） ——
 
