@@ -1,3 +1,5 @@
 build.config.properties
-.gradle
-.idea
+.gradle/
+.idea/
+build/
+local.properties
