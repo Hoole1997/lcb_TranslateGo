@@ -10,10 +10,13 @@ import androidx.lifecycle.lifecycleScope
 import com.android.common.bill.ads.AdResult
 import com.android.common.bill.ads.ext.AdShowExt
 import com.android.common.bill.ui.NativeAdStyleType
+import com.example.lcb.app.LcbAppDelegateProvider
 import kotlinx.coroutines.launch
 
 private const val INTERSTITIAL_INTERVAL_MS = 45_000L
 private const val INTERSTITIAL_STEP = 2
+private const val AD_TYPE_INTERSTITIAL = 2
+private const val AD_TYPE_NATIVE = 4
 
 private object BusinessAdFrequency {
     private var actionCount = 0
@@ -38,14 +41,16 @@ fun Context.findFragmentActivity(): FragmentActivity? = when (this) {
 }
 
 fun FragmentActivity.loadInterstitialThen(
+    position: String,
     condition: () -> Boolean = { BusinessAdFrequency.shouldShowInterstitial() },
     call: () -> Unit
 ) {
-    loadInterstitial(condition = condition) { call.invoke() }
+    loadInterstitial(position = position, condition = condition) { call.invoke() }
 }
 
 fun FragmentActivity.loadNative(
     container: ViewGroup,
+    position: String,
     styleType: NativeAdStyleType = NativeAdStyleType.STANDARD,
     condition: () -> Boolean = { true },
     call: (Boolean) -> Unit = {}
@@ -58,10 +63,12 @@ fun FragmentActivity.loadNative(
                 return@launch
             }
 
+            reportLauncherAdCall(position, AD_TYPE_NATIVE)
             val success = AdShowExt.showNativeAdInContainer(
                 context = container.context,
                 container = container,
-                styleType = styleType
+                styleType = styleType,
+                position = position,
             )
 
             if (success) {
@@ -79,6 +86,7 @@ fun FragmentActivity.loadNative(
 }
 
 fun FragmentActivity.loadInterstitial(
+    position: String,
     condition: () -> Boolean = { true },
     call: (Boolean) -> Unit
 ) {
@@ -89,12 +97,21 @@ fun FragmentActivity.loadInterstitial(
                 return@launch
             }
 
-            when (AdShowExt.showInterstitialAd(this@loadInterstitial)) {
+            reportLauncherAdCall(position, AD_TYPE_INTERSTITIAL)
+            when (AdShowExt.showInterstitialAd(this@loadInterstitial, position = position)) {
                 is AdResult.Success -> call.invoke(true)
                 is AdResult.Failure -> call.invoke(false)
             }
         } catch (_: Exception) {
             call.invoke(false)
         }
+    }
+}
+
+private fun FragmentActivity.reportLauncherAdCall(position: String, adType: Int) {
+    runCatching {
+        (application as? LcbAppDelegateProvider)
+            ?.appDelegate
+            ?.appShowAd(this, position, adType)
     }
 }

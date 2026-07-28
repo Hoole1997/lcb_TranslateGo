@@ -13,6 +13,7 @@ import com.example.lcb.app.utils.loadNative
 
 @Composable
 fun BusinessNativeAd(
+    position: String,
     modifier: Modifier = Modifier,
     adKey: Any? = Unit,
     condition: () -> Boolean = { true },
@@ -33,6 +34,10 @@ fun BusinessNativeAd(
             return@LaunchedEffect
         }
         container.removeAllViews()
-        host.loadNative(container = container, condition = condition)
+        host.loadNative(
+            container = container,
+            position = position,
+            condition = condition,
+        )
     }
 }

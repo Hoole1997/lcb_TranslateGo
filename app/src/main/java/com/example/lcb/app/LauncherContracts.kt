@@ -1,5 +1,6 @@
 package com.example.lcb.app
 
+import android.app.Activity
 import org.json.JSONObject
 
 typealias AttributionListener = (
@@ -12,6 +13,8 @@ typealias AttributionListener = (
 ) -> Unit
 
 interface LauncherSdkGateway {
+    fun appShowAd(activity: Activity, position: String = "", adType: Int = -1)
+
     fun setNetworkEventListener(listener: AttributionListener)
 
     fun mmmobOnImpression(args: JSONObject)

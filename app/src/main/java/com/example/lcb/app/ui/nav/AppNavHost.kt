@@ -18,6 +18,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.example.lcb.app.ad.AdPositions
 import com.example.lcb.app.di.ServiceLocator
 import com.example.lcb.app.feature.about.AboutScreen
 import com.example.lcb.app.feature.feedback.FeedbackScreen
@@ -81,7 +82,9 @@ fun AppNavHost() {
             }
         }
         if (withAd) {
-            activity?.loadInterstitialThen { navigate() } ?: navigate()
+            activity?.loadInterstitialThen(AdPositions.DRAWER_NAVIGATION) {
+                navigate()
+            } ?: navigate()
         } else {
             navigate()
         }
@@ -125,12 +128,12 @@ fun AppNavHost() {
                     onMenuClick = { coroutineScope.launch { drawerState.open() } },
                     showMenuHint = showEmailHint,
                     onTapInput = {
-                        activity?.loadInterstitialThen {
+                        activity?.loadInterstitialThen(AdPositions.HOME_TEXT_TRANSLATE) {
                             navController.navigate(Route.TextTranslate)
                         } ?: navController.navigate(Route.TextTranslate)
                     },
                     onTapVoice = {
-                        activity?.loadInterstitialThen {
+                        activity?.loadInterstitialThen(AdPositions.HOME_VOICE_TRANSLATE) {
                             navController.navigate(Route.VoiceTranslate)
                         } ?: navController.navigate(Route.VoiceTranslate)
                     },

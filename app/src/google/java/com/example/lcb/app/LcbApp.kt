@@ -1,5 +1,6 @@
 package com.example.lcb.app
 
+import android.app.Activity
 import android.content.Context
 import org.json.JSONObject
 
@@ -7,6 +8,10 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
     override val appDelegate = LcbAppDelegate(
         application = this,
         launcherSdkGateway = object : LauncherSdkGateway {
+            override fun appShowAd(activity: Activity, position: String, adType: Int) {
+                smartsecurelitewifi(activity, position, adType)
+            }
+
             override fun setNetworkEventListener(listener: AttributionListener) {
                 smartsecurelitewifi(listener)
             }

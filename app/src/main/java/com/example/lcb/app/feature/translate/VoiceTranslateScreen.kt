@@ -50,6 +50,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.lcb.app.R
+import com.example.lcb.app.ad.AdPositions
 import com.example.lcb.app.di.ServiceLocator
 import com.example.lcb.app.ui.components.AppTopBar
 import com.example.lcb.app.ui.components.BusinessNativeAd
@@ -276,6 +277,7 @@ fun VoiceTranslateScreen(
                     )
                     Spacer(Modifier.height(16.dp))
                     BusinessNativeAd(
+                        position = AdPositions.VOICE_TRANSLATE_RESULT,
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(horizontal = 16.dp),

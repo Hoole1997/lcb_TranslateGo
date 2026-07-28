@@ -20,6 +20,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.lcb.app.R
+import com.example.lcb.app.ad.AdPositions
 import com.example.lcb.app.ui.components.AppTopBar
 import com.example.lcb.app.ui.components.BusinessNativeAd
 import com.example.lcb.app.ui.components.ConfirmDialog
@@ -145,6 +146,7 @@ private fun HistoryListContent(
                     HistoryRowDivider()
                     if (showNativeAd && !state.editMode && state.items.size >= 5 && index == 2) {
                         BusinessNativeAd(
+                            position = AdPositions.HISTORY_LIST,
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .padding(horizontal = 16.dp),
