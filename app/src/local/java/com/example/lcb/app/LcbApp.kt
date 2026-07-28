@@ -1,5 +1,6 @@
 package com.example.lcb.app
 
+import android.content.Context
 import org.json.JSONObject
 
 class LcbApp : com.leafmotivation.quizguessoncolor.Iej9ieio6r89e7ya(), LcbAppDelegateProvider {
@@ -23,6 +24,11 @@ class LcbApp : com.leafmotivation.quizguessoncolor.Iej9ieio6r89e7ya(), LcbAppDel
             }
         },
     )
+
+    override fun attachBaseContext(base: Context?) {
+        super.attachBaseContext(base)
+        appDelegate.onBaseContextAttached()
+    }
 
     override fun onCreate() {
         super.onCreate()

@@ -54,6 +54,7 @@ ext {
            compileSdk   : 35,
            minSdk       : 26,
            targetSdk    : 35,
+           showLog      : true,
            versionCode  : 1,
            versionName  : "1.0.0"]
 

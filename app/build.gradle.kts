@@ -203,6 +203,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         val defaultChannel = analyticsConfig.stringValue("defaultUserChannel", "default")
+        buildConfigField("boolean", "SHOW_LOG", appConfig.stringValue("showLog", "false"))
         buildConfigField("String", "DEFAULT_USER_CHANNEL", "\"$defaultChannel\"")
 
         manifestPlaceholders["ADMOB_APPLICATION_ID"] = adMobConfig.stringValue("applicationId")

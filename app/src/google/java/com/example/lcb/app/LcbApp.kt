@@ -1,5 +1,6 @@
 package com.example.lcb.app
 
+import android.content.Context
 import org.json.JSONObject
 
 class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvider {
@@ -23,6 +24,11 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
             }
         },
     )
+
+    override fun attachBaseContext(base: Context?) {
+        super.attachBaseContext(base)
+        appDelegate.onBaseContextAttached()
+    }
 
     override fun onCreate() {
         super.onCreate()
