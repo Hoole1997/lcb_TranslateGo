@@ -389,10 +389,10 @@ dependencies {
     }
     add(strippedMmmob.name, "com.mmmob:dev_2:1.0.10")
     implementation(files(strippedMmmob))
-    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.9") {
+    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.10") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.3") {
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.4") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
 
