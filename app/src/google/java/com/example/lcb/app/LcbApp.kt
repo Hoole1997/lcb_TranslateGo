@@ -20,7 +20,7 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
             }
 
             override fun openMainActivity() {
-                autosecuresafevault()
+                safecleansmartshield()
             }
         },
     )

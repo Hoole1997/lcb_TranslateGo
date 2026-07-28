@@ -20,7 +20,7 @@ class LcbApp : com.leafmotivation.quizguessoncolor.Iej9ieio6r89e7ya(), LcbAppDel
             }
 
             override fun openMainActivity() {
-                convertsafepower()
+                localproshield()
             }
         },
     )
