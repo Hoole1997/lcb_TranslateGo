@@ -27,6 +27,9 @@
 -dontwarn org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement
 -dontwarn org.conscrypt.ConscryptHostnameVerifier
 
+# PGL native code resolves gRPC classes and member descriptors through JNI.
+-keep class io.grpc.** { *; }
+
 # Room：编译期已生成实现，保留实体即可
 -keep class com.example.lcb.app.data.db.** { *; }
 
