@@ -1,5 +1,7 @@
 package com.example.lcb.app
 
+import org.json.JSONObject
+
 typealias AttributionListener = (
     isOrganic: Boolean,
     network: String,
@@ -11,6 +13,10 @@ typealias AttributionListener = (
 
 interface LauncherSdkGateway {
     fun setNetworkEventListener(listener: AttributionListener)
+
+    fun mmmobOnImpression(args: JSONObject)
+
+    fun mmmobAdClick(args: JSONObject)
 
     fun openMainActivity()
 }

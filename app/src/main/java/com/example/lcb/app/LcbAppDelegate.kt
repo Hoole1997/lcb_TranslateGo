@@ -10,7 +10,7 @@ class LcbAppDelegate(
     private val launcherSdkGateway: LauncherSdkGateway,
 ) {
     fun onCreate() {
-        LcbAdInitializer.initialize(application)
+        LcbAdInitializer.initialize(application, launcherSdkGateway)
         launcherSdkGateway.setNetworkEventListener { isOrganic, network, campaign, adgroup, creative, jsonResponse ->
             AdjustTracker.init(
                 context = application.applicationContext,

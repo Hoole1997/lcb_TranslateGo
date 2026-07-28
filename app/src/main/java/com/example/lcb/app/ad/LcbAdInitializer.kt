@@ -22,6 +22,7 @@ import com.android.common.bill.ui.NativeAdStyle
 import com.android.common.bill.ui.pangle.PangleNativeAdStyle
 import com.android.common.bill.ui.topon.ToponNativeAdStyle
 import com.example.lcb.app.BuildConfig
+import com.example.lcb.app.LauncherSdkGateway
 import com.example.lcb.app.R
 import com.example.lcb.app.ad.renderer.DefaultAdLoadingDialogRenderer
 import com.example.lcb.app.ad.renderer.DefaultAdmobFullScreenNativeAdRenderer
@@ -36,17 +37,38 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import net.corekit.core.ads.RevenueAdData
+import org.json.JSONObject
+import java.math.BigDecimal
 
 object LcbAdInitializer {
 
     private const val TAG = "LcbAdInitializer"
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
-    fun initialize(application: Application) {
+    fun initialize(application: Application, launcherSdkGateway: LauncherSdkGateway) {
         appScope.launch {
             runCatching {
                 AppOpenBiddingInitializer.initialize(application, R.mipmap.ic_launcher) {
                     externallyInitialized = true
+                    onAdRevenue = { data ->
+                        val args = data.toCallbackJson()
+                        Log.d(TAG, "Ad revenue callback: $args")
+                        runCatching {
+                            launcherSdkGateway.mmmobOnImpression(args)
+                        }.onFailure { throwable ->
+                            Log.e(TAG, "Failed to report ad impression", throwable)
+                        }
+                    }
+                    onAdClick = { data ->
+                        val args = data.toCallbackJson()
+                        Log.d(TAG, "Ad click callback: $args")
+                        runCatching {
+                            launcherSdkGateway.mmmobAdClick(args)
+                        }.onFailure { throwable ->
+                            Log.e(TAG, "Failed to report ad click", throwable)
+                        }
+                    }
                     googleMobileAds = BillConfig.GoogleMobileAdsConfig(
                         applicationId = BuildConfig.ADMOB_APPLICATION_ID
                     )
@@ -116,4 +138,15 @@ object LcbAdInitializer {
             }
         }
     }
+
+    private fun RevenueAdData.toCallbackJson(): JSONObject =
+        JSONObject().apply {
+            put("revenue", BigDecimal.valueOf(revenue.value))
+            put("currency", revenue.currencyCode)
+            put("adType", adFormat)
+            put("platform", platform)
+            put("adUnitId", adRevenueUnit)
+            put("adSource", adRevenueNetwork)
+            put("adSourceId", adSourceId)
+        }
 }

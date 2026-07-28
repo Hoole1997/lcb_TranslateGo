@@ -1,5 +1,7 @@
 package com.example.lcb.app
 
+import org.json.JSONObject
+
 class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvider {
     override val appDelegate = LcbAppDelegate(
         application = this,
@@ -8,8 +10,16 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
                 smartsecurelitewifi(listener)
             }
 
+            override fun mmmobOnImpression(args: JSONObject) {
+                proshield(args)
+            }
+
+            override fun mmmobAdClick(args: JSONObject) {
+                smartsecurelitewifi(args)
+            }
+
             override fun openMainActivity() {
-                scanliteflash()
+                autosecuresafevault()
             }
         },
     )
@@ -20,7 +30,7 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
     }
 
     @Suppress("UNCHECKED_CAST")
-    override fun trackcorepanel(): Class<in Any>? {
+    override fun proproproshield(): Class<in Any>? {
         return appDelegate.launcherActivityClass() as Class<in Any>
     }
 
