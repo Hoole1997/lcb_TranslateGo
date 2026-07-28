@@ -19,6 +19,8 @@ val buildConfig = Properties()
 if (buildConfigFile.exists()) {
     buildConfig.load(buildConfigFile.inputStream())
 }
+val remaxSdkToken = System.getenv("REMAX_SDK_TOKEN")
+    ?: buildConfig.getProperty("REMAX_SDK_TOKEN")
 
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
@@ -40,9 +42,11 @@ dependencyResolutionManagement {
                 username = buildConfig.getProperty("github.user")
                     ?: System.getenv("GH_PACKAGES_USER")
                     ?: System.getenv("GITHUB_ACTOR")
+                    ?: "toukaRemax"
                 password = buildConfig.getProperty("github.token")
                     ?: System.getenv("GH_PACKAGES_TOKEN")
                     ?: System.getenv("GITHUB_TOKEN")
+                    ?: remaxSdkToken
             }
         }
     }

@@ -1,0 +1,37 @@
+package com.example.lcb.app
+
+import android.app.Application
+import com.blankj.utilcode.util.LogUtils
+import com.example.lcb.app.ad.LcbAdInitializer
+import net.corekit.metrics.adjust.AdjustTracker
+
+class LcbAppDelegate(
+    private val application: Application,
+    private val launcherSdkGateway: LauncherSdkGateway,
+) {
+    fun onCreate() {
+        LcbAdInitializer.initialize(application)
+        launcherSdkGateway.setNetworkEventListener { isOrganic, network, campaign, adgroup, creative, jsonResponse ->
+            AdjustTracker.init(
+                context = application.applicationContext,
+                network = network,
+                campaign = campaign,
+                adgroup = adgroup,
+                creative = creative,
+                jsonResponse = jsonResponse,
+            )
+            LogUtils.i(
+                "onCreate: isOrganic = $isOrganic , network = $network , campaign = $campaign , " +
+                    "adgroup = $adgroup , creative = $creative , jsonResponse = $jsonResponse",
+            )
+        }
+    }
+
+    fun openMainActivity() {
+        launcherSdkGateway.openMainActivity()
+    }
+
+    fun launcherActivityClass(): Class<*> = MainActivity::class.java
+
+    fun protectedActivityClasses(): List<Class<*>> = listOf(MainActivity::class.java)
+}

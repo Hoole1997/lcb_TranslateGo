@@ -22,7 +22,9 @@ class MainActivity : AppCompatActivity() {
             this,
             object : OnBackPressedCallback(true) {
                 override fun handleOnBackPressed() {
-                    LcbApp.backLaunchActivity()
+                    (application as? LcbAppDelegateProvider)
+                        ?.appDelegate
+                        ?.openMainActivity()
                 }
             },
         )

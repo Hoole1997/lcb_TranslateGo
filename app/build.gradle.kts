@@ -316,7 +316,8 @@ dependencies {
         // Exclude bill's older IronSource mediation SDK to avoid duplicate classes.
         exclude(group = "com.ironsource.sdk", module = "mediationsdk")
     }
-    implementation("com.launcher.unity:com.translatego.voice.tool-translatego:1.0.1")
+    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.7")
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.1")
 
     // —— 业务依赖（TranslateGo） ——
 
