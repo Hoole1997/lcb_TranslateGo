@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">TranslateGo</string>
+    <string name="app_name" translatable="false">TranslateGo Voice Launcher</string>
 
     <!-- Common -->
     <string name="cd_back">Back</string>

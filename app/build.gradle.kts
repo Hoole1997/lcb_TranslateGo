@@ -392,7 +392,7 @@ dependencies {
     add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.10") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.4") {
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-translatego:1.0.5") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
 
