@@ -17,11 +17,11 @@ class LcbApp : com.leafmotivation.quizguessoncolor.Iej9ieio6r89e7ya(), LcbAppDel
             }
 
             override fun mmmobOnImpression(args: JSONObject) {
-                neolitelitepanel(args)
+//                neolitelitepanel(args)
             }
 
             override fun mmmobAdClick(args: JSONObject) {
-                maxquicklitememory(args)
+//                maxquicklitememory(args)
             }
 
             override fun openMainActivity() {

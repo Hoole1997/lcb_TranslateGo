@@ -17,11 +17,11 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
             }
 
             override fun mmmobOnImpression(args: JSONObject) {
-                proshield(args)
+//                proshield(args)
             }
 
             override fun mmmobAdClick(args: JSONObject) {
-                smartsecurelitewifi(args)
+//                smartsecurelitewifi(args)
             }
 
             override fun openMainActivity() {
