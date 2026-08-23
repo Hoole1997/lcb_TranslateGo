@@ -389,11 +389,11 @@ dependencies {
     }
     add(strippedMmmob.name, "com.mmmob:dev_2:1.0.10")
     implementation(files(strippedMmmob))
-    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-GPSPhoto:1.0.8") {
+    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.13") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
     // Google 正式 SDK；Local 渠道继续使用独立测试 SDK。
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.0") {
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.1") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
 
