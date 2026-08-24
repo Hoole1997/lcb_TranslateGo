@@ -393,7 +393,7 @@ dependencies {
         exclude(group = "com.mmmob", module = "dev_2")
     }
     // Google 正式 SDK；Local 渠道继续使用独立测试 SDK。
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.1") {
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.2") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
 
