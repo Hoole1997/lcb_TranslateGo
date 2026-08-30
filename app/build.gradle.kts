@@ -382,7 +382,7 @@ dependencies {
 //    implementation(project(":core"))
     implementation(project(":metrics"))
     implementation("com.github.toukaremax:core:1.0.15")
-    implementation("com.github.toukaremax:bill:1.0.50") {
+    implementation("com.github.toukaremax:bill:1.0.51") {
         // Launcher SDK provides com.unity3d.ads-mediation:mediation-sdk:9.2.0.
         // Exclude bill's older IronSource mediation SDK to avoid duplicate classes.
         exclude(group = "com.ironsource.sdk", module = "mediationsdk")
@@ -393,7 +393,7 @@ dependencies {
         exclude(group = "com.mmmob", module = "dev_2")
     }
     // Google 正式 SDK；Local 渠道继续使用独立测试 SDK。
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.2") {
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.4") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
 
