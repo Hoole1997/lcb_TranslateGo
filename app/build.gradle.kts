@@ -395,6 +395,8 @@ dependencies {
     // Google 正式 SDK；Local 渠道继续使用独立测试 SDK。
     add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.4") {
         exclude(group = "com.mmmob", module = "dev_2")
+        // 正式 SDK 已包含对应实现；旧业务 AAR 会重复打包 R8 annotation 类。
+        exclude(group = "com.ads.mmup", module = "com.translatego.voice.tool_1.1.0")
     }
 
     // —— 业务依赖（TranslateGo） ——
