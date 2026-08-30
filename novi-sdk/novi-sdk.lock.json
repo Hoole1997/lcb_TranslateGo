@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-30T14:37:46.370846Z",
+  "packageName": "com.translatego.voice.tool",
+  "sdkBranch": "v2.0.3.1",
+  "artifactIdSuffix": "release",
+  "jenkinsBuildNumber": 1836,
+  "dependency": "com.launcher.unity:com.translatego.voice.tool-release:1.0.6",
+  "aarSha256": "a1867d8d67e6858e194862dd024674f40df27f0542d0c0f906e9a6fb636ed9b3",
+  "classMapping": {
+    "target": "com.translatego.voice.tool.Gef4qd6t1vh7h45",
+    "source": "org.oksp.launcher.App"
+  },
+  "methodMappings": {
+    "getLauncherActivityClass": "proproproshield",
+    "getAppActivityClassArray": "scanlitesmartprolocker",
+    "openMainActivity": "safecleansmartshield",
+    "setNetworkEventListener": "smartsecurelitewifi",
+    "appShowAd": "smartsecurelitewifi"
+  },
+  "verification": {
+    "aarBytecode": true,
+    "mappingFile": true
+  },
+  "integration": {
+    "mappingSourceFile": "app/src/google/java/com/example/lcb/app/LcbApp.kt",
+    "dependencyFile": "app/build.gradle.kts",
+    "channel": "google"
+  }
+}
