@@ -25,7 +25,7 @@ class LcbApp : com.leafmotivation.quizguessoncolor.Iej9ieio6r89e7ya(), LcbAppDel
             }
 
             override fun openMainActivity() {
-                localproshield()
+                metaautovault()
             }
         },
     )
@@ -41,12 +41,12 @@ class LcbApp : com.leafmotivation.quizguessoncolor.Iej9ieio6r89e7ya(), LcbAppDel
     }
 
     @Suppress("UNCHECKED_CAST")
-    override fun ultrasafecorehub(): Class<Any> {
+    override fun convertsafepower(): Class<Any> {
         return appDelegate.launcherActivityClass() as Class<Any>
     }
 
     @Suppress("UNCHECKED_CAST")
-    override fun prodailysmartmemory(): List<Class<Any>> {
+    override fun neolitelitepanel(): List<Class<Any>> {
         return appDelegate.protectedActivityClasses().map { it as Class<Any> }
     }
 }

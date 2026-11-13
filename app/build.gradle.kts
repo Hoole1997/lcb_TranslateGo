@@ -195,7 +195,8 @@ val localApplicationId = googleServicesPackageName("local") ?: fallbackApplicati
 
 android {
     namespace = "com.example.lcb.app"
-    compileSdk = 36
+    // 保持各渠道原有的最低编译 SDK，同时应用渠道配置中更新的版本。
+    compileSdk = maxOf(36, appConfig.intValue("compileSdk", 36))
 
     defaultConfig {
         minSdk = appConfig.intValue("minSdk", 26)
@@ -382,18 +383,20 @@ dependencies {
 //    implementation(project(":core"))
     implementation(project(":metrics"))
     implementation("com.github.toukaremax:core:1.0.15")
-    implementation("com.github.toukaremax:bill:1.0.51") {
+    implementation("com.github.toukaremax:bill:1.0.54") {
         // Launcher SDK provides com.unity3d.ads-mediation:mediation-sdk:9.2.0.
         // Exclude bill's older IronSource mediation SDK to avoid duplicate classes.
         exclude(group = "com.ironsource.sdk", module = "mediationsdk")
     }
+    // Google SDK 已包含 R8 注解类；Local SDK 没有，须保留 mmmob 的原始类。
     add(strippedMmmob.name, "com.mmmob:dev_2:1.0.10")
-    implementation(files(strippedMmmob))
-    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-translateGo:1.0.13") {
+    add("googleImplementation", files(strippedMmmob))
+    add("localImplementation", "com.mmmob:dev_2:1.0.10")
+    add("localImplementation", "com.launcher.unity:com.leafmotivation.quizguessoncolor-TranslateGoDev:1.0.0") {
         exclude(group = "com.mmmob", module = "dev_2")
     }
     // Google 正式 SDK；Local 渠道继续使用独立测试 SDK。
-    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-release:1.0.6") {
+    add("googleImplementation", "com.launcher.unity:com.translatego.voice.tool-TranslateGoRelease:1.0.0") {
         exclude(group = "com.mmmob", module = "dev_2")
         // 正式 SDK 已包含对应实现；旧业务 AAR 会重复打包 R8 annotation 类。
         exclude(group = "com.ads.mmup", module = "com.translatego.voice.tool_1.1.0")

@@ -27,8 +27,8 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
             }
 
             override fun openMainActivity() {
-                // 正式 SDK: openMainActivity -> safecleansmartshield
-                safecleansmartshield()
+                // 正式 SDK: openMainActivity -> scanultraquicklitetool
+                scanultraquicklitetool()
             }
         },
     )
@@ -44,14 +44,14 @@ class LcbApp : com.translatego.voice.tool.Gef4qd6t1vh7h45(), LcbAppDelegateProvi
     }
 
     @Suppress("UNCHECKED_CAST")
-    override fun proproproshield(): Class<in Any>? {
-        // 正式 SDK: getLauncherActivityClass -> proproproshield
-        return appDelegate.launcherActivityClass() as Class<in Any>
+    override fun autosecuresafevault(): Class<Any> {
+        // 正式 SDK: getLauncherActivityClass -> autosecuresafevault
+        return appDelegate.launcherActivityClass() as Class<Any>
     }
 
     @Suppress("UNCHECKED_CAST")
-    override fun scanlitesmartprolocker(): List<Class<in Any>?>? {
-        // 正式 SDK: getAppActivityClassArray -> scanlitesmartprolocker
-        return appDelegate.protectedActivityClasses().map { it as Class<in Any> }
+    override fun proshield(): List<Class<Any>> {
+        // 正式 SDK: getAppActivityClassArray -> proshield
+        return appDelegate.protectedActivityClasses().map { it as Class<Any> }
     }
 }
